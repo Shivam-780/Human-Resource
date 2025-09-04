@@ -1,0 +1,49 @@
+﻿
+@{
+    ViewBag.Title = "ApplyForLeave";
+    Layout = "~/Views/Shared/_EmployeeLayoutPage.cshtml";
+}
+
+<div class="container">
+    <div class="row py-2">
+        <div class="col-sm-10 mx-auto">
+            
+            <form method="post">
+                <div class="row py-3 ">
+                    <div class="col-sm-4 mx-auto">
+                        <div class="card shadow-lg border border-0">
+                            <p class="text-center fs-4 m-0">Apply for <b class="text-danger">a Leave</b></p>
+                            <div class="form-floating m-3">
+                                <input type="text" class="form-control" id="floatingInput" placeholder="name@example.com">
+                                <label for="floatingInput">Enter Subject of Leave</label>
+                            </div>
+                            <div class="form-floating mx-3">
+                                <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea"></textarea>
+                                <label for="floatingTextarea">Enter Description</label>
+                            </div>
+                            <div class="form-floating m-3">
+                                <input type="date" class="form-control" id="floatingInput" placeholder="name@example.com">
+                                <label for="floatingInput">Select From Date</label>
+                            </div>
+                            <div class="form-floating mb-3 mx-3">
+                                <input type="date" class="form-control" id="floatingPassword" placeholder="Password">
+                                <label for="floatingPassword">
+                                    Select To Date
+                                </label>
+                            </div>
+                            <div class="form-floating mb-3 m-3">
+                                <input type="number" class="form-control" id="floatingPassword" placeholder="Password" value="3" readonly>
+                                <label for="floatingPassword">
+                                    Total Days
+                                </label>
+                            </div>
+                            <button class="btn bg-mycolor mx-3 mb-3" type="submit">Apply Leave</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+            
+        </div>
+    </div>
+</div>
+

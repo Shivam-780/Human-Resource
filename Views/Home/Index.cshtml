@@ -1,0 +1,24 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+<div class="container-fluid">
+    <div class="row bg-danger" style="min-height:500px;">
+        <div class="col-sm-3 mx-auto login p-0" >
+            <div class="h3 text-light text-center bg-secondary p-1">Admin Login</div>
+                <form method="post">
+                    <div>
+                        <div class="input-group mt-5 px-5 flex-nowrap">
+                            <span class="input-group-text" id="addon-wrapping"><i class="fa fa-circle-user"></i></span>
+                            <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="addon-wrapping" name="AdminUserNameAttribute">
+                        </div>
+                        <div class="input-group my-4 px-5 flex-nowrap">
+                            <span class="input-group-text" id="addon-wrapping"><i class="fa fa-lock"></i></span>
+                            <input type="password" class="form-control" placeholder="Password" aria-label="Username" aria-describedby="addon-wrapping" name="AdminPasswordAttribute">
+                        </div>
+                    </div>
+                    <div class="px-5"> <a class="btn btn-success w-100">Login Now</a></div>
+                </form>
+        </div>
+    </div>
+</div>
